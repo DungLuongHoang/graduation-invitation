@@ -23,7 +23,8 @@ const GUESTS = {
     "ngoc-han": "Ngọc Hân",
     "kim-ngan": "Kim Ngân",
     "tien-khoi": "Tiến Khôi",
-    "hong-phat": "Hồng Phát"
+    "hong-phat": "Hồng Phát",
+    "ngoc-thuy": "Ngọc Thúy"
 };
 
 // Khi có khách mới, thêm theo mẫu:
