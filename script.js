@@ -24,6 +24,7 @@ const GUESTS = {
     "kim-ngan": "Kim Ngân",
     "tien-khoi": "Tiến Khôi",
     "hong-phat": "Hồng Phát",
+    "thao-vy": "Thảo Vy",
     "ngoc-thuy": "Ngọc Thúy"
 };
 
