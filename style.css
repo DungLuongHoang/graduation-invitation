@@ -1,0 +1,742 @@
+:root {
+    --pink: #d98eab;
+    --dark-pink: #ad6482;
+    --light-pink: #fff0f5;
+    --pale-pink: #fce5ed;
+    --cream: #fffdfb;
+    --text: #906b7b;
+    --gold: #c9a56a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.mobile-only-br {
+    display: none;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    background: var(--light-pink);
+    color: var(--text);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* MUSIC */
+
+.music-button {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 100;
+    background: white;
+    color: var(--dark-pink);
+    border: 1px solid #edc4d4;
+    border-radius: 30px;
+    padding: 12px 18px;
+    font-size: 13px;
+    box-shadow: 0 5px 15px #b66c8b22;
+}
+
+/* COVER PAGE */
+
+/* Đưa nội dung chính ra giữa và cho phép 2 ảnh nằm hai bên */
+.cover-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 32px 70px;
+    background:
+        radial-gradient(circle at top, #ffffff, transparent 60%),
+        linear-gradient(135deg, #fff0f5, #f8dce7);
+}
+
+.cover-content {
+    width: 100%;
+    max-width: 440px;
+    flex-shrink: 1;
+    z-index: 2;
+}
+
+/* Khung bọc ngoài tạo viền trắng gợn sóng + đổ bóng */
+.photo-wave-wrap {
+    width: 220px;
+    height: 275px;
+    padding: 7px; /* Độ dày viền trắng xung quanh */
+    background: white;
+    clip-path: url(#wavy-frame);
+    -webkit-clip-path: url(#wavy-frame);
+    filter: drop-shadow(0 12px 24px #b66c8b40);
+    z-index: 2;
+    flex-shrink: 0;
+    transition: transform 0.35s ease;
+}
+
+.photo-wave-wrap:hover {
+    transform: scale(1.04) rotate(0deg) !important;
+}
+
+/* Ảnh bên trong cũng cắt theo khuôn gợn sóng */
+.side-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    clip-path: url(#wavy-frame);
+    -webkit-clip-path: url(#wavy-frame);
+}
+
+.side-photo-left {
+    transform: rotate(-4deg);
+}
+
+.side-photo-left .side-photo {
+    object-position: center top;
+}
+
+.side-photo-right {
+    transform: rotate(4deg);
+}
+
+.side-photo-right .side-photo {
+    object-position: center top;
+}
+
+.eyebrow {
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: #b77b94;
+}
+
+
+.cover-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 8vw, 72px);
+    font-weight: 400;
+    color: var(--dark-pink);
+    margin: 20px 0;
+}
+
+.cover-description {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 4vw, 25px);
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.envelope {
+    font-size: 65px;
+    margin: 25px 0;
+    animation: floating 2s ease-in-out infinite;
+}
+
+.main-button {
+    background: var(--pink);
+    color: white;
+    border: none;
+    padding: 17px 38px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 8px 20px #d98eab55;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: translateY(-4px);
+    background: var(--dark-pink);
+}
+
+.main-button span {
+    margin-left: 8px;
+}
+
+.decoration {
+    position: absolute;
+    color: #dc9db5;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.flower-one {
+    top: 15%;
+    left: 8%;
+    font-size: 65px;
+}
+
+.flower-two {
+    bottom: 12%;
+    right: 10%;
+    font-size: 75px;
+}
+
+.heart-one {
+    top: 25%;
+    right: 12%;
+    font-size: 45px;
+}
+
+.star-one {
+    bottom: 22%;
+    left: 13%;
+    font-size: 50px;
+}
+
+.grad-cap-one {
+    top: 12%;
+    right: 22%;
+    font-size: 42px;
+    transform: rotate(15deg);
+    animation: floating 3s ease-in-out infinite;
+}
+
+.scroll-one {
+    bottom: 18%;
+    left: 20%;
+    font-size: 38px;
+    transform: rotate(-15deg);
+    animation: floating 2.5s ease-in-out infinite;
+}
+
+.sparkle-one {
+    top: 45%;
+    left: 6%;
+    font-size: 30px;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* INVITATION PAGE */
+
+.invitation-page {
+    padding: 85px 20px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff0f5, #f8dce7);
+}
+
+.invitation-card {
+    background: var(--cream);
+    width: 100%;
+    max-width: 700px;
+    padding: 65px 55px;
+    border: 1px solid #edc6d4;
+    outline: 5px solid white;
+    box-shadow: 0 15px 50px #c98ca033;
+    text-align: center;
+}
+
+.flower {
+    font-size: 45px;
+    color: var(--pink);
+    margin: 30px 0 10px;
+}
+
+.script-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 8vw, 72px);
+    font-weight: 400;
+    color: var(--dark-pink);
+}
+
+.subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-style: italic;
+    margin: 15px auto;
+}
+
+.divider {
+    width: 70%;
+    border-top: 1px solid #eccbd7;
+    margin: 35px auto;
+    position: relative;
+}
+
+.divider span {
+    position: relative;
+    top: -14px;
+    padding: 0 18px;
+    background: var(--cream);
+    color: var(--pink);
+    font-size: 22px;
+}
+
+.dear-label {
+    font-size: 15px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: #b77b94;
+}
+
+.phonenumber-label {
+    max-width: 520px;
+    margin: 15px auto;
+    font-size: 19px;
+    line-height: 2;
+    color: var(--text);
+}
+
+#guest-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 42px);
+    font-weight: 600;
+    color: var(--dark-pink);
+    margin: 18px 0 25px;
+    overflow-wrap: anywhere;
+}
+
+.message {
+    max-width: 520px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 2;
+    color: var(--text);
+}
+
+.event-details {
+    background: #fff3f7;
+    border: 1px solid #f4d9e3;
+    border-radius: 18px;
+    padding: 30px 20px;
+    margin: 40px 0 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.detail span {
+    font-size: 25px;
+    color: var(--pink);
+}
+
+.detail p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin: 8px 0;
+    color: #b77b94;
+}
+
+.detail strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.7;
+    display: block;
+    color: #936078;
+}
+
+.parking-button {
+    background: white;
+    color: var(--dark-pink);
+    border: 2px solid #e8b8cb;
+    padding: 15px 28px;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.parking-button:hover {
+    background: var(--pale-pink);
+    transform: translateY(-3px);
+}
+
+.parking-button span {
+    margin: 0 8px;
+}
+
+.closing {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 40px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    font-weight: 400;
+    color: var(--dark-pink);
+    margin-top: 20px;
+}
+
+.bottom-flower {
+    font-size: 38px;
+    color: var(--pink);
+    margin-top: 30px;
+}
+
+/* PARKING PAGE */
+
+.parking-page {
+    padding: 90px 20px 120px;
+    background: linear-gradient(135deg, #fff0f5, #f9e4eb);
+}
+
+.parking-container {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.parking-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 9vw, 75px);
+    font-weight: 400;
+    color: var(--dark-pink);
+    margin: 15px 0;
+}
+
+.parking-intro {
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0 auto 35px;
+    max-width: 600px;
+}
+
+.parking-card {
+    background: var(--cream);
+    border: 1px solid #edc6d4;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 25px 0;
+    text-align: left;
+    box-shadow: 0 8px 25px #b66c8b12;
+}
+
+.parking-card.recommended {
+    border: 2px solid #d98eab;
+}
+
+.priority-label {
+    display: inline-block;
+    background: #fce5ed;
+    color: #a65f7c;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.parking-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-pink);
+    font-size: 23px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.address {
+    font-size: 14px;
+    color: #a77b8d;
+    margin-bottom: 18px;
+}
+
+.parking-image {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-bottom: 20px;
+}
+
+.parking-description {
+    font-size: 16px;
+    line-height: 2;
+    margin-top: 12px;
+}
+
+.parking-ending {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: var(--dark-pink);
+    margin-top: 40px;
+}
+
+/* PAGE NAVIGATION */
+
+.page-navigation {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    background: #fffdfb;
+    border-top: 1px solid #edc6d4;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 -5px 20px #b66c8b15;
+}
+
+.nav-button {
+    border: 1px solid #e5b2c5;
+    background: #fff0f5;
+    color: var(--dark-pink);
+    border-radius: 30px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.nav-button:hover:not(:disabled) {
+    background: var(--pink);
+    color: white;
+}
+
+.nav-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+#page-indicator {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark-pink);
+    white-space: nowrap;
+}
+
+/* INTRO SCREEN - MÀN HÌNH BUNG NÓN */
+
+.intro-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: radial-gradient(circle at center, #ffffff 0%, #fff0f5 55%, #f6d5e2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.intro-screen.fade-out {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-cap {
+    font-size: 95px;
+    line-height: 1;
+    margin-bottom: 20px;
+    display: inline-block;
+    /* Hiệu ứng bung nón từ nhỏ lên to rồi nhún nhẹ */
+    animation:
+        capPop 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) forwards,
+        capFloat 2.4s ease-in-out 0.9s infinite;
+    filter: drop-shadow(0 12px 20px #b66c8b40);
+}
+
+.intro-text {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--dark-pink);
+    margin-bottom: 28px;
+    opacity: 0;
+    animation: fadeInUp 0.7s ease 0.4s forwards;
+}
+
+.intro-button {
+    background: var(--pink);
+    color: white;
+    border: none;
+    padding: 15px 34px;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 8px 22px #d98eab66;
+    opacity: 0;
+    animation: fadeInUp 0.7s ease 0.65s forwards;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.intro-button:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px) scale(1.03);
+}
+
+@keyframes capPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.2) rotate(-25deg) translateY(30px);
+    }
+    70% {
+        opacity: 1;
+        transform: scale(1.15) rotate(8deg) translateY(-6px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(-5deg) translateY(0);
+    }
+}
+
+@keyframes capFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-10px) rotate(3deg);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .mobile-only-br {
+        display: inline;
+    }
+
+    .cover-page {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 18px;
+        padding: 95px 20px 70px;
+    }
+
+    /* Ẩn dung1.jpg trên điện thoại */
+    .side-photo-left {
+        display: none;
+    }
+
+    /* Hiện dung2.jpg và đưa lên trên */
+    .side-photo-right {
+        display: block;
+        order: 1;
+        width: 175px;
+        height: 175px;
+        transform: rotate(3deg);
+    }
+
+    .cover-content {
+        order: 2;
+        max-width: 100%;
+    }
+
+    .grad-cap-one {
+        top: 9%;
+        right: 8%;
+        font-size: 32px;
+    }
+    .scroll-one {
+        bottom: 10%;
+        left: 8%;
+        font-size: 30px;
+    }
+    .sparkle-one {
+        display: none; /* Ẩn bớt trên màn hình nhỏ cho đỡ rối */
+    }
+
+    .cover-page {
+        padding-top: 110px;
+    }
+
+    .cover-title {
+        font-size: 48px;
+    }
+
+    .invitation-page {
+        padding: 85px 15px 110px;
+    }
+
+    .invitation-card {
+        padding: 45px 22px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+
+    .detail strong {
+        font-size: 17px;
+    }
+
+    .parking-page {
+        padding: 85px 15px 110px;
+    }
+
+    .parking-card {
+        padding: 22px;
+    }
+
+    .parking-card h2 {
+        font-size: 20px;
+    }
+
+    .parking-description {
+        font-size: 15px;
+    }
+
+    .music-button {
+        top: 12px;
+        right: 12px;
+        font-size: 11px;
+        padding: 10px 13px;
+    }
+
+    .page-navigation {
+        gap: 10px;
+        padding: 12px 10px;
+    }
+
+    .nav-button {
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+    #page-indicator {
+        font-size: 12px;
+    }
+}

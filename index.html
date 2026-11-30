@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f5">
+    <title>Thiệp Mời Tốt Nghiệp - Dung</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <audio id="background-music" loop></audio>
+
+    <!-- MÀN HÌNH CHÀO NÓN TỐT NGHIỆP -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-content">
+            <div class="intro-cap">🎓</div>
+            <p class="intro-text">Lương Hoàng Dung đã gửi bạn <br class="mobile-only-br"> một tin nhắn</p>
+            <button id="intro-button" class="intro-button">
+                ✨ Chạm để xem ✨
+            </button>
+        </div>
+    </div>
+
+    <button id="music-button" class="music-button">
+        ♫ Mở nhạc nghe cho vui nè bạn
+    </button>
+
+    <main>
+
+        <!-- TRANG 1: BÌA THIỆP -->
+        <section id="page-1" class="page cover-page">
+
+            <div class="photo-wave-wrap side-photo-left">
+                <img id="dung-photo-1" src="assets/dung1.jpg"
+                     alt="Ảnh tốt nghiệp của Dung 1"
+                     class="side-photo">
+            </div>
+
+            <div class="cover-content">
+
+                <h1 class="cover-title">Trân trọng mời bạn</h1>
+
+                <p class="cover-description">
+                    Đến dự lễ tốt nghiệp của mình
+                </p>
+
+                <div class="envelope">
+                    <span>💌</span>
+                </div>
+
+                <button id="open-button" class="main-button">
+                    Mở thiệp nè
+                    <span>♡</span>
+                </button>
+
+            </div>
+
+            <div class="photo-wave-wrap side-photo-right">
+                <img id="dung-photo-2" src="assets/dung2.jpg"
+                     alt="Ảnh tốt nghiệp của Dung 2"
+                     class="side-photo">
+            </div>
+
+            <div class="decoration flower-one">✿</div>
+            <div class="decoration flower-two">❀</div>
+            <div class="decoration heart-one">♡</div>
+            <div class="decoration star-one">✧</div>
+            <div class="decoration grad-cap-one">🎓</div>
+            <div class="decoration scroll-one">📜</div>
+            <div class="decoration sparkle-one">✨</div>
+
+        </section>
+
+
+        <!-- TRANG 2: THIỆP MỜI -->
+        <section id="page-2" class="page invitation-page hidden">
+
+            <article class="invitation-card">
+
+                <p class="eyebrow">LỜI MỜI ĐẶC BIỆT</p>
+
+                <div class="flower">✿🎓✿</div>
+
+                <h1 class="script-title">Ngày <br class="mobile-only-br"> Tốt Nghiệp</h1>
+
+                <p class="subtitle">Một hành trình mới bắt đầu...</p>
+
+                <div class="divider"><span>♡</span></div>
+
+                <p class="dear-label">THÂN GỬI</p>
+
+                <h2 id="guest-name">Bạn thân mến</h2>
+
+                <p class="message">
+                    Mình rất vui khi được mời bạn đến dự
+                    lễ tốt nghiệp của mình,<br> khi thành công vượt qua 4 năm vật vã <br> muốn chiến thì tránh hơi ngại chông gai.
+                </p>
+
+                <div class="event-details">
+
+                    <div class="detail">
+                        <span>✧</span>
+                        <p>NGÀY</p>
+                        <strong>Chủ Nhật, 06/12/2026</strong>
+                    </div>
+
+                    <div class="detail">
+                        <span>♡</span>
+                        <p>THỜI GIAN</p>
+                        <strong>11 giờ – 12 giờ trưa</strong>
+                    </div>
+
+                    <div class="detail">
+                        <span>✿</span>
+                        <p>ĐỊA ĐIỂM</p>
+                        <strong>
+                            Trường Đại học <br class="mobile-only-br"> Khoa học Tự nhiên
+                        </strong>
+                        <strong>
+                            227 Nguyễn Văn Cừ, Phường Chợ Quán, TP. Hồ Chí Minh
+                        </strong>
+                    </div>
+
+                </div>
+
+                <button id="parking-button" class="parking-button">
+                    <span>♡</span>
+                    Xem chỗ gửi xe
+                    <span>→</span>
+                </button>
+
+                <p class="closing">
+                    Được bạn đến dự là niềm vinh hạnh <br class="mobile-only-br"> to lớn của mình!!!
+                </p>
+
+                <h2 class="signature">Lương Hoàng Dung</h2>
+                
+                <p class="phonenumber-label">
+                    SĐT/Zalo: 0376753106
+                </p>
+
+                <div class="bottom-flower">❀</div>
+
+            </article>
+
+        </section>
+
+
+        <!-- TRANG 3: HƯỚNG DẪN GỬI XE -->
+        <section id="page-3" class="page parking-page hidden">
+
+            <div class="parking-container">
+
+                <p class="eyebrow">MỘT CHÚT LƯU Ý NHỎ</p>
+
+                <h1 class="parking-title">Chỗ gửi xe</h1>
+
+                <p class="parking-intro">
+                    Một vài địa điểm gửi xe để bạn <br class="mobile-only-br"> thuận tiện đến dự lễ tốt nghiệp nhé!
+                </p>
+
+
+                <!-- ĐỊA ĐIỂM 1 -->
+                <article class="parking-card recommended">
+
+                    <span class="priority-label">ƯU TIÊN NHẤT ♡</span>
+
+                    <h2>1. Trường Đại học Sư phạm</h2>
+
+                    <p class="address">
+                        Địa chỉ: 280 An Dương Vương, phường Chợ Quán, TP.HCM.
+                    </p>
+
+                    <img src="assets/su-pham.jpg"
+                         alt="Bãi gửi xe trường Đại học Sư phạm"
+                         class="parking-image">
+
+                    <p class="parking-description">
+                        Trên hình là cổng chính, thường thì sẽ đóng nên
+                        bạn chạy thêm một chút theo hướng mũi tên sẽ thấy cổng phụ, 
+                        đi từ cổng đó vào để gửi xe nha
+                        (tính từ hướng quẹo từ Nguyễn Văn Cừ vào An Dương Vương).
+                    </p>
+
+                    <p class="parking-description">
+                        Gửi xe xong thì bạn đi bộ thông qua cổng
+                        bên hông trường mình, rồi quẹo phải là sẽ
+                        thấy tòa Hội trường I. Lúc đó đông đúc
+                        lắm, nhìn là biết liền à!
+                    </p>
+
+                    <p class="parking-description">
+                        Có gì thì gọi điện hoặc nhắn tin cho mình nha.
+                    </p>
+
+                </article>
+
+
+                <!-- ĐỊA ĐIỂM 2 -->
+                <article class="parking-card">
+
+                    <h2>2. Trường Đại học Khoa học Tự nhiên</h2>
+
+                    <p class="address">
+                        Địa chỉ: 227 Nguyễn Văn Cừ, Phường Chợ Quán, TP. Hồ Chí Minh (Kế bên cổng chính của trường)
+                    </p>
+
+                    <img src="assets/khtn.jpg"
+                         alt="Bãi gửi xe trường Đại học Khoa học Tự nhiên"
+                         class="parking-image">
+
+                    <p class="parking-description">
+                        Nó ở phía bên hông trường mình, mũi tên là đang tính từ hướng Nguyễn Văn Cừ xuống vòng xoay Lý Thái Tổ.
+                    </p>
+
+                    <p class="parking-description">
+                        Chỗ này rất mau hết chỗ gửi xe và khá chật,
+                        nên mình không khuyến nghị lắm.
+                        Mình nghĩ nếu không gửi được bên Sư phạm
+                        thì mới nên qua đây xem thử.
+                    </p>
+
+                </article>
+
+
+                <!-- ĐỊA ĐIỂM 3 -->
+                <article class="parking-card">
+
+                    <h2>3. Nowzone Fashion Mall</h2>
+
+                    <p class="address">
+                        Địa chỉ: 235 Nguyễn Văn Cừ, Phường Cầu Ông Lãnh, TP. Hồ Chí Minh 
+                        (Tra google map có ghim sẵn "bãi đỗ xe Nowzone", bạn đi theo đó cho dễ nha)
+                    </p>
+
+                    <img src="assets/nowzone.png"
+                         alt="Trung tâm thương mại Nowzone"
+                         class="parking-image">
+
+                    <p class="parking-description">
+                        Đi bộ qua trường mình hơi xa.
+                        Mình nghĩ nếu không gửi được 2 chỗ trên thì bạn có thể gửi xe ở đây, 
+                        rồi đi bộ qua trường mình cũng được.
+                    </p>
+
+                </article>
+
+                <p class="parking-ending">
+                    Hẹn gặp bạn <br class="mobile-only-br"> vào ngày hôm đó nhé! ♡
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ĐIỀU HƯỚNG -->
+    <nav id="page-navigation" class="page-navigation hidden">
+
+        <button id="back-button" class="nav-button">
+            ← Quay lại
+        </button>
+
+        <span id="page-indicator">1 / 3</span>
+
+        <button id="next-button" class="nav-button">
+            Tiếp theo →
+        </button>
+
+    </nav>
+
+
+    <script src="script.js"></script>
+
+    <!-- KHUÔN CẮT KHUNG ẢNH GỢN SÓNG -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <clipPath id="wavy-frame" clipPathUnits="objectBoundingBox">
+                <path d="M 0.5,0.03
+                         C 0.58,0 0.65,0.05 0.72,0.03
+                         C 0.8,0.01 0.87,0.06 0.93,0.11
+                         C 0.98,0.16 0.96,0.25 0.98,0.33
+                         C 1,0.41 0.96,0.49 0.98,0.57
+                         C 1,0.65 0.96,0.73 0.93,0.81
+                         C 0.89,0.89 0.82,0.95 0.74,0.97
+                         C 0.66,0.99 0.58,0.95 0.5,0.97
+                         C 0.42,0.99 0.34,0.95 0.26,0.97
+                         C 0.18,0.99 0.11,0.93 0.07,0.85
+                         C 0.03,0.77 0.01,0.68 0.02,0.6
+                         C 0.04,0.52 0,0.44 0.02,0.36
+                         C 0.04,0.28 0.01,0.2 0.06,0.13
+                         C 0.11,0.06 0.19,0.02 0.27,0.03
+                         C 0.35,0.05 0.42,0 0.5,0.03 Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+</body>
+</html>
